@@ -74,10 +74,10 @@ class SuperUser(User):
 
 
 # проверка
-user1 = User('Paul McCartney', 'paul', '1234', 85)
-user2 = User('George Harrison', 'george', '5678', 80)  # исправлено для соответствия примеру
-user3 = User('Richard Starkey', 'ringo', '8520', 85)
-admin = SuperUser('John Lennon', 'john', '0000', 95, 'admin')
+user1 = User('Paul McCartney', 'paul', '1234', 3)
+user2 = User('George Harrison', 'george', '5678', 2)
+user3 = User('Richard Starkey', 'ringo', '8523', 3)
+admin = SuperUser('John Lennon', 'john', '0000', 'admin', 5)
 
 print("\nshow_info()")
 user1.show_info()
